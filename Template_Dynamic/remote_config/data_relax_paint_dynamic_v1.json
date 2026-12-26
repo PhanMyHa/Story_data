@@ -1,0 +1,15 @@
+[
+  {
+    "id": 9401,
+    "svgPath": "Template_Dynamic/zen_01/zen_01.svg",
+    "thumbnailPath": "Template_Dynamic/zen_01/thumbnail/zen_01.webp",
+    "category": "nature",
+    "level": "3",
+    "isPremium": false,
+    "price": 0,
+    "order": 220,
+    "total": 411,
+    "ratio": 1.5,
+    "thumbnailNoProgress": "Template_Dynamic/zen_01/thumbnail/zen_01_no_progress.webp"
+  }
+]

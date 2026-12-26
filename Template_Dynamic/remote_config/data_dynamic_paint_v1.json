@@ -1,0 +1,24 @@
+[
+  {
+    "patternId": 9401,
+    "key": "zen_01",
+    "basePath": "Template_Dynamic/zen_01/dynamic/",
+    "dataFile": "data.json",
+    "layerFile": "lottie_layer.bin",
+    "imagesDir": "images/",
+    "images": [
+      "img_0.webp",
+      "img_1.webp",
+      "img_2.webp",
+      "img_3.webp",
+      "img_4.webp",
+      "img_5.webp"
+    ],
+    "regionIdPrefix": "r",
+    "canvas": 1800,
+    "layerCount": 6,
+    "frameRate": 10,
+    "frames": 38500,
+    "loop": true
+  }
+]
